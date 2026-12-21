@@ -1,0 +1,14 @@
+# Local notes and exports (local-first: personal kitchen data stays off Git)
+*.local.md
+notes/
+exports/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node (tests only, no dependencies)
+node_modules/
+npm-debug.log*
